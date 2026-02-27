@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Coupon Dashboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <header>
+    <div>
+      <p class="eyebrow">Newsletter-Coupons</p>
+      <h1>Coupon Dashboard</h1>
+      <p class="subhead">Die neuesten Deals aus deinem Postfach. Automatische Extraktion, Filter für Status &amp; Händler, Markierung als verwendet.</p>
+    </div>
+    <button id="refresh-btn">Erneut laden</button>
+  </header>
+
+  <section class="toolbar">
+    <div class="select-group">
+      <label for="status-filter">Status</label>
+      <select id="status-filter">
+        <option value="all">Alle</option>
+        <option value="new">Neu</option>
+        <option value="used">Verwendet</option>
+      </select>
+    </div>
+    <div class="select-group">
+      <label for="store-filter">Shop</label>
+      <select id="store-filter">
+        <option value="all">Alle</option>
+      </select>
+    </div>
+    <p id="last-refresh">... lädt</p>
+  </section>
+
+  <div id="coupon-grid" class="grid"></div>
+
+  <template id="coupon-template">
+    <article class="card">
+      <header>
+        <div>
+          <p class="tag" id="store-label"></p>
+          <h2 id="code"></h2>
+        </div>
+        <button class="small" id="toggle-status"></button>
+      </header>
+      <p class="metadata" id="discount"></p>
+      <p class="notes" id="notes"></p>
+      <footer>
+        <p>Gültig bis <strong id="expires"></strong></p>
+        <p class="metadata">{{ subject }}</p>
+      </footer>
+    </article>
+  </template>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

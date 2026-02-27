@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  background: #030712;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+header {
+  padding: 2rem;
+  background: linear-gradient(135deg, #1d2671, #0f172a 65%);
+  border-bottom: 1px solid #1f2937;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+title,
+.eyebrow {
+  margin: 0;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+header h1 {
+  margin: 0.2rem 0;
+  font-size: 2.2rem;
+}
+
+.subhead {
+  margin: 0;
+  color: #cbd5f5;
+  max-width: 40rem;
+}
+
+#refresh-btn {
+  border: none;
+  background: #22d3ee;
+  color: #0f172a;
+  font-weight: 700;
+  padding: 0.7rem 1.25rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+#refresh-btn:hover {
+  transform: translateY(-2px);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1.5rem 2rem;
+  align-items: center;
+}
+
+.select-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+select {
+  border-radius: 0.5rem;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: inherit;
+  padding: 0.5rem 0.75rem;
+}
+
+#last-refresh {
+  margin-left: auto;
+  color: #94a3b8;
+}
+
+.grid {
+  padding: 0 2rem 3rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: #0f172a;
+  border: 1px solid #1f2937;
+  border-radius: 1rem;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.6);
+}
+
+.card header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.card .tag {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-radius: 999px;
+  border: 1px solid #475569;
+  padding: 0.2rem 0.6rem;
+}
+
+.card .tag.Netto {
+  border-color: #22c55e;
+  color: #22c55e;
+}
+
+.card .tag.Werbung,
+.card .tag.Sonstige {
+  border-color: #c084fc;
+  color: #c084fc;
+}
+
+.small {
+  background: #1d4ed8;
+  border: none;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.metadata {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.notes {
+  margin: 0;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
